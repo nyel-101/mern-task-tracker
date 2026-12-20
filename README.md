@@ -5,6 +5,7 @@ A full-stack task tracker built with MongoDB, Express, React, and Node.js.
 ## Project Structure
 
 - `.gitignore`
+- `README.md`
 - `client/`
 - `server/`
 
